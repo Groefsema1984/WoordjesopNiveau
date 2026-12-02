@@ -1,0 +1,17 @@
+{
+  "name": "Woordjes op Niveau",
+  "short_name": "Woordjes",
+  "description": "Foto van je woordenlijst, slim oefenen tot de toets.",
+  "lang": "nl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0C1D48",
+  "theme_color": "#0C1D48",
+  "icons": [
+    {"src": "huisstijl/logo/png/icoon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "huisstijl/logo/png/icoon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "huisstijl/logo/png/icoon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "huisstijl/logo/png/icoon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

@@ -1,0 +1,23 @@
+name: Controle
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kern (nakijken, herhalen, planning)
+        run: node tests/kerntest.mjs
+      - name: App in de browser
+        run: |
+          npm install --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8790 --bind 127.0.0.1 &
+          sleep 1
+          node tests/apptest.mjs
