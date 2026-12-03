@@ -1,7 +1,7 @@
 // Woordjes op Niveau · werkt ook zonder internet (oefenen), nieuwe versie bij de volgende keer openen
 // © 2026 Op Niveau. Alle rechten voorbehouden.
-const CACHE = 'won-2026-12-02a';
-const BESTANDEN = ['./', 'index.html', 'stijl.css', 'js/app.js', 'js/kern.js', 'js/hulp.js', 'huisstijl/op-niveau.css',
+const CACHE = 'won-2026-12-03a';
+const BESTANDEN = ['./', 'index.html', 'stijl.css', 'js/app.js', 'js/kern.js', 'js/sociaal.js', 'js/hulp.js', 'huisstijl/op-niveau.css',
   'huisstijl/fonts/lexend-latin.woff2', 'huisstijl/fonts/montserrat-latin.woff2', 'huisstijl/logo/woordmerk-woordjes-licht.svg',
   'huisstijl/logo/woordmerk-algemeen-licht.svg', 'huisstijl/logo/golfpijl.svg', 'huisstijl/logo/draad.svg', 'huisstijl/logo/icoon.svg', 'manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(BESTANDEN)).then(() => self.skipWaiting())); });
