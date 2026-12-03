@@ -1,0 +1,10 @@
+# Goedgekeurde taalcheck-meldingen: nagekeken, geen fout (bijv. eigennaam, vakterm of bewust foute zin in een oefening).
+# Elke regel: regel | gemarkeerd woord | tekst
+DER | der | der Hund - de hond
+MORFOLOGIK_RULE_NL_NL | Katze | die Katze - de kat
+MORFOLOGIK_RULE_NL_NL | chien | le chien - de hond
+MORFOLOGIK_RULE_NL_NL | is-teken | Eén woord per regel, met een streepje, is-teken of tab ertussen. Bijvoorbeeld: 3
+MORFOLOGIK_RULE_NL_NL | le | Verkeerd lidwoord (der/die/das, le/la)
+MORFOLOGIK_RULE_NL_NL | le | le chien - de hond
+MORFOLOGIK_RULE_NL_NL | perro | el perro - de hond
+NL_SIMPLE_REPLACE_Ü | ü | Accent of puntjes vergeten (é, ü, ß)
