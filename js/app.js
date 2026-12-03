@@ -24,7 +24,8 @@ function dunneBalk(titel, pct = null) {
 const VOET = () => `<footer class="on-onder"><div class="wrap on-in"><img class="on-woordmerk" src="huisstijl/logo/woordmerk-algemeen-licht.svg" alt="Op Niveau" style="height:28px">
   <span>© 2026 Op Niveau</span><a href="https://taalenrekenenopniveau.nl/privacy.html" target="_blank" rel="noopener">Privacy</a>
   <a href="https://taalenrekenenopniveau.nl/contact.html" target="_blank" rel="noopener">Contact</a>
-  <a href="#" data-ga="instellingen">Instellingen</a></div></footer>`;
+  <a href="#" data-ga="instellingen">Instellingen</a>
+  ${typeof sociaalKnoppen === 'function' ? sociaalKnoppen() : ''}</div></footer>`;  // socialemediaknoppen: js/sociaal.js
 
 function go(naam, a = {}) {
   scherm = naam; arg = a;
